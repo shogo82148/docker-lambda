@@ -2144,6 +2144,7 @@ var/lang/lib/node_modules/npm/node_modules/semver/internal/identifiers.js
 var/lang/lib/node_modules/npm/node_modules/semver/internal/lrucache.js
 var/lang/lib/node_modules/npm/node_modules/semver/internal/parse-options.js
 var/lang/lib/node_modules/npm/node_modules/semver/internal/re.js
+var/lang/lib/node_modules/npm/node_modules/semver/internal/trim-comparator-whitespace.js
 var/lang/lib/node_modules/npm/node_modules/semver/package.json
 var/lang/lib/node_modules/npm/node_modules/semver/preload.js
 var/lang/lib/node_modules/npm/node_modules/semver/range.bnf
